@@ -1,0 +1,11 @@
+AN_1;Analog;In;1
+AN_2;Analog;Out;2
+DIG_1;Digital;In;3
+DIG_2;Digital;Out;4
+POW_1;Power;Bid;5
+POW_2;Power;Bid;6
+AN_3;Analog;Out;7
+DIG_3;Digital;In;8
+DIG_4;Digital;Out;9
+POW_3;Power;Bid;10
+AN_4;Analog;Out;11
